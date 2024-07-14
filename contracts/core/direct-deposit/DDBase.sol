@@ -15,9 +15,9 @@ pragma solidity 0.8.20;
 
 import {AccessControlEnumerable} from "@openzeppelin/contracts/access/extensions/AccessControlEnumerable.sol";
 import {IZaiStablecoin} from "../../interfaces/IZaiStablecoin.sol";
-import {IDDBase} from "../../interfaces/core/IDDBase.sol";
+import {IDDPool} from "../../interfaces/core/IDDPool.sol";
 
-abstract contract DDBBase is IDDBase {
+abstract contract DDBBase is IDDPool {
     IZaiStablecoin public zai;
     address public hub;
 
