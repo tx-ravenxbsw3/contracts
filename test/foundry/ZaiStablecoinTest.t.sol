@@ -1,16 +1,23 @@
-// SPDX-License-Identifier: UNLICENSED
-pragma solidity ^0.8.13;
+// SPDX-License-Identifier: GPL-3.0
 
-import {ZaiStablecoin} from "../../contracts/core/ZaiStablecoin.sol";
-import {MockLayerZero} from "../../contracts/tests/MockLayerZero.sol";
-import {Test, console} from "../../lib/forge-std/src/Test.sol";
+// ███╗   ███╗ █████╗ ██╗  ██╗ █████╗
+// ████╗ ████║██╔══██╗██║  ██║██╔══██╗
+// ██╔████╔██║███████║███████║███████║
+// ██║╚██╔╝██║██╔══██║██╔══██║██╔══██║
+// ██║ ╚═╝ ██║██║  ██║██║  ██║██║  ██║
+// ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 
-contract ZaiStablecoinTest is Test {
-  ZaiStablecoin public zai;
+// Website: https://maha.xyz
+// Discord: https://discord.gg/mahadao
+// Twitter: https://twitter.com/mahaxyz_
 
+pragma solidity 0.8.20;
+
+import {BaseTest} from "./BaseTest.t.sol";
+
+contract ZaiStablecoinTest is BaseTest {
   function setUp() public {
-    MockLayerZero lz = new MockLayerZero();
-    zai = new ZaiStablecoin(address(lz), address(0x1));
+    setUpBase();
   }
 
   function test_NameAndSymbol() public view {
