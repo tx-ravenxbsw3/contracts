@@ -1,5 +1,5 @@
 {
-  "address": "0xD31ED200b3a00Ae18CF91F6fe394dC7066d64C3c",
+  "address": "0xA07cf1c081F46524A133c1B6E8eE0B5f96A51255",
   "abi": [
     {
       "inputs": [
@@ -379,6 +379,19 @@
       "type": "function"
     },
     {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_stargate",
+          "type": "address"
+        }
+      ],
+      "name": "setStargatePool",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
       "inputs": [],
       "name": "slippage",
       "outputs": [
@@ -432,7 +445,7 @@
     }
   ],
   "args": [
-    "0x154F52B347D8E48b8DbD8D8325Fe5bb45AAdCCDa",
+    "0x0A27E060C0406f8Ab7B64e3BEE036a37e5a62853",
     "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "0x27a16dc786820b16e5c9028b75b99f6f604b5d26",
     "0x00000000000000000000000017a71d4b54179315ff0aee17a246e3004d07bb33",

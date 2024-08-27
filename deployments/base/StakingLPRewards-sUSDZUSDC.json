@@ -1,5 +1,5 @@
 {
-  "address": "0x4a487C14e13731212E26617F1eA86DaaFeEFabC5",
+  "address": "0x1097dFe9539350cb466dF9CA89A5e61195A520B0",
   "abi": [
     {
       "inputs": [],
@@ -1687,14 +1687,14 @@
     }
   ],
   "args": [
-    "Staked USDz/USDC Pool",
+    "Staked xUSDz/USDC Pool",
     "sUSDZUSDC",
-    "0xd52881ea5880712a3f91bc1391598312321d2d84",
+    "0x72d509aff75753aaad6a10d3eb98f2dbc58c480d",
     "0x7427E82f5abCbcA2a45cAfE6e65cBC1FADf9ad9D",
     "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
     "0x554bba833518793056CF105E66aBEA330672c0dE",
     604800,
     "0x0000000000000000000000000000000000000000"
   ],
-  "numDeployments": 1
+  "numDeployments": 2
 }
