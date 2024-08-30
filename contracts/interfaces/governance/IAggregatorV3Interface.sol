@@ -26,11 +26,5 @@ interface IAggregatorV3Interface {
 
   function latestTimestamp() external view returns (uint256);
 
-  function priceId() external view returns (bytes32);
-
-  function pyth() external view returns (address);
-
-  function updateFeeds(bytes[] calldata priceUpdateData) external payable;
-
   function version() external pure returns (uint256);
 }
