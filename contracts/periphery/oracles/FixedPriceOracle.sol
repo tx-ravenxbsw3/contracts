@@ -28,4 +28,8 @@ contract FixedPriceOracle is DumbAggregatorOracle {
   function getPrice() public view override returns (int256 price) {
     price = price_;
   }
+
+  function getPriceFor(uint256 amount) public view returns (int256) {
+    return (latestAnswer() * int256(amount)) / int256(1 * 10 ** decimals());
+  }
 }
