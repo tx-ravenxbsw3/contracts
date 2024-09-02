@@ -10,21 +10,18 @@ async function main(hre: HardhatRuntimeEnvironment) {
   const proxyAdminD = await deployments.get("ProxyAdmin");
   const mahaD = await deployments.get("MAHA");
   const usdcD = await deployments.get("USDC");
+  const vault = await deployments.get("StakingLPRewards-sUSDZUSDC");
   const safe = "0x7427E82f5abCbcA2a45cAfE6e65cBC1FADf9ad9D";
 
-  const name = "Staked xUSDz/MAHA Pool"; // string memory _name,
-  const symbol = "sUSDZMAHA"; // string memory _symbol,
+  const name = "Wrapped Staked xUSDz/MAHA Pool"; // string memory _name,
+  const symbol = "wsUSDZMAHA"; // string memory _symbol,
   const stakingToken = "0x6B22E989E1D74621ac4c8bcb62bcC7EE7c25b45A";
 
   const params = [
-    name,
-    symbol,
-    stakingToken, // address _stakingToken,
-    safe, // address _governance,
-    usdcD.address, // address _rewardToken1,
-    mahaD.address, // address _rewardToken2,
-    86400 * 7, // uint256 _rewardsDuration,
-    ZeroAddress, // address _staking
+    name, // string memory _name,
+    symbol, // string memory _symbol,
+    vault.address, // address _vault,
+    [mahaD.address, usdcD.address], // address[] memory _rewardTokens
   ];
 
   const contractD = await deployProxy(
