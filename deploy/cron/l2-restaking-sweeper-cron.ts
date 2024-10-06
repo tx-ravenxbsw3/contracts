@@ -3,7 +3,7 @@ import { deployProxy } from "../../scripts/utils";
 import assert from "assert";
 
 async function main(hre: HardhatRuntimeEnvironment) {
-  assert(hre.network.name === "base", "Wrong network");
+  assert(hre.network.name !== "mainnet", "Wrong network");
   const { deployments } = hre;
 
   const [deployer] = await hre.ethers.getSigners();
