@@ -9,8 +9,8 @@ async function main(hre: HardhatRuntimeEnvironment) {
     "0xcf5540fffcdc3d510b18bfca6d2b9987b0772559", // address _odos,
   ];
 
-  await deployContract(hre, "ZapMint", args, "ZapMint");
+  await deployContract(hre, "ZapMintMainnet", args, "ZapMintMainnet");
 }
 
-main.tags = ["ZapMint"];
+main.tags = ["ZapMintMainnet"];
 export default main;
