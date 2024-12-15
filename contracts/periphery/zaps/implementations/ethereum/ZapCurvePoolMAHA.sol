@@ -25,7 +25,7 @@ contract ZapCurvePoolMAHA is ZapCurvePoolBase {
   IERC20 public maha;
   address public odos;
 
-  constructor(address _staking, address _psm, IERC20 _maha, address _odos) ZapBaseEthereum(_staking, _psm) {
+  constructor(address _staking, address _psm, address _maha, address _odos) ZapBaseEthereum(_staking, _psm) {
     maha = IERC20(_maha);
     odos = _odos;
     maha.approve(address(pool), type(uint256).max);
