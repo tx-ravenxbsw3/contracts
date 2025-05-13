@@ -70,5 +70,5 @@ async function main(hre: HardhatRuntimeEnvironment) {
   }
 }
 
-main.tags = ["GovernanceToken"];
+main.tags = ["GovernanceTokenBase"];
 export default main;
